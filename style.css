@@ -1,0 +1,21 @@
+/* style.css */
+
+.bg-teal {
+  background-color: #008080 !important;
+}
+
+.bg-soft {
+  background-color: #f3f6f9;
+}
+
+.btn-dark {
+  background-color: #333;
+  border: none;
+}
+
+.btn-dark:hover {
+  background-color: #111;
+}
+.bg-banner {
+  background-color: #31dbdb; /* dark teal */
+}
